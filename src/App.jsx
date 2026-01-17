@@ -174,7 +174,7 @@ function App() {
             <div className="lg:w-1/2 relative">
               <div className="absolute -top-20 -left-20 w-64 h-64 bg-pink-500 rounded-full blur-[100px] opacity-20"></div>
               <img
-                src="https://i.pinimg.com/736x/a7/f6/8e/a7f68e007cec2c8f1d378d8f7568b721.jpg"
+                src="https://i.pinimg.com/1200x/7d/a9/71/7da97180d730fde550ce8c33774afb18.jpg"
                 alt="Professional Businessman"
                 className="relative z-10 w-full max-w-lg mx-auto shadow-2xl"
               />
